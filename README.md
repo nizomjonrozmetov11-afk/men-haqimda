@@ -42,3 +42,13 @@ Kelajakda professional dasturchi bo'lish va o'z loyihalarimni yaratish.
 
 \[GitHub](https://github.com)
 
+\## Yana qiziqishlarim
+
+
+
+\- HTML
+
+\- CSS
+
+\- Yangi web saytlar yaratish
+
