@@ -52,3 +52,9 @@ Kelajakda professional dasturchi bo'lish va o'z loyihalarimni yaratish.
 
 \- Yangi web saytlar yaratish
 
+\## Kelajakdagi rejam
+
+
+
+Men JavaScriptni chuqur o'rganib, professional dasturchi bo'lishni xohlayman.
+
